@@ -38,7 +38,7 @@
         </nav>
     </header>
 
-    <main>
+    <main id="indexmain">
 
         <div id="introduction" class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-5 p-5 md:p-[30px] mt-5 md:mt-10">
 
@@ -60,7 +60,7 @@
 
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 place-items-center gap-6 md:gap-[30px] px-5 md:px-10 py-5">
+        <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 place-items-center gap-6 md:gap-[30px] px-5 md:px-10 py-5" id="projet">
 
             <div class="flex flex-col justify-between p-5 w-full max-w-[400px] min-h-[300px] md:h-[350px] bg-white rounded-[6px] shadow-lg shadow-white-900/30">
 
@@ -84,7 +84,7 @@
 
             </div>
 
-        </div>
+        </div> -->
 
     </main>
 
@@ -93,15 +93,7 @@
         <p class="text-xl md:text-2xl mb-4">
             Votre API Key
         </p>
-
-        <input
-            type="password"
-            name="AI.url"
-            id="inp-api"
-            placeholder="API key"
-            class="border-blue-700 border-[2px] rounded-[6px] h-[40px] w-full px-2 focus:outline-none"
-        >
-
+        <input type="password" name="AI.url" id="inp-api" placeholder="API key" class="border-blue-700 border-[2px] rounded-[6px] h-[40px] w-full px-2 focus:outline-none">
         <button type="submit" id="closeAI" class="bg-blue-500 h-[45px] w-full mt-4 text-white rounded-[8px]">
             submit
         </button>

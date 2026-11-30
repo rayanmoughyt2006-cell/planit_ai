@@ -1,17 +1,12 @@
-export async function getdata() {
-    let response = await fetch("./data/data.json")
-    let data = await response.json()
-
-    return data
-}
-
-
 export async function sendata(prompt) {
+    const key  = document.getElementById("inp-api").value
+    if(!key){alert('write you apikey please');
+        return null;}
     const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent', {
         method: 'POST',
         headers: {
             'content-type': 'application/json',
-            'x-goog-api-key': ''
+            'x-goog-api-key': key
         },
         body: JSON.stringify({
             contents: [{
